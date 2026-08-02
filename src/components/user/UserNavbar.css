@@ -1,0 +1,448 @@
+.navbar {
+    height: 62px;
+    margin: 0;
+    background-color: #d1d1d1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    color: #000000;
+    z-index: 99999;
+    display: flex !important;
+    align-items: center !important;
+    padding: 0px !important;
+}
+
+.navbar-logo {
+    cursor: pointer;
+    font-weight: bolder;
+    color: rgb(0, 0, 0);
+    margin-right: 40px;
+    margin-left: 20px;
+
+}
+
+.navbar-logo a:hover {
+    color: rgb(0, 0, 0) !important;
+}
+
+.navname {
+    background-color: inherit;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 28px;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+.navname:hover {
+    color: rgb(255, 204, 0);
+}
+
+.nav-link {
+    padding-left: 15px;
+
+}
+
+.nav-logout {
+    font-weight: 550;
+    background-color: inherit;
+    border: none;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    margin-right: 15px;
+
+}
+
+.nav-logout:hover {
+    color: rgb(0, 0, 0);
+
+}
+
+
+.nav-user-name {
+    text-transform: capitalize;
+    cursor: pointer;
+    font-weight: 550;
+    text-decoration: none;
+    background-color: inherit;
+    border: none;
+    color: rgb(255, 255, 255);
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-user-name:hover {
+    color: rgb(255, 255, 255);
+}
+
+.navbar_logo_image {
+    height: 40px;
+}
+
+.nav-user-name img {
+    margin-right: 10px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.popup1 ul a {
+    text-decoration: none;
+}
+
+@media (max-width:464px) {
+    .navname {
+        margin-top: 20px !important;
+        margin-left: 30px;
+    }
+}
+
+@media (min-width:464px) and (max-width:991px) {
+    .navbar-toggler {
+        margin-right: 20px;
+    }
+
+    .navname {
+        margin-top: 20px !important;
+    }
+
+    .nav-user-name img {
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .navbar-collapse {
+        height: fit-content;
+        background-color: #e8e8e8;
+    }
+
+    .nav-logout {
+        font-weight: 550;
+        background-color: inherit;
+        border: none;
+        cursor: pointer;
+        color: rgb(0, 0, 0);
+        margin-left: 15px;
+    }
+
+    .networth {
+        display: none !important;
+    }
+
+    .networth1 {
+        font-weight: 550;
+        background-color: inherit;
+        border: none;
+        text-decoration: none;
+        cursor: pointer;
+        color: rgb(0, 133, 40);
+        margin-right: 15px;
+    }
+
+    .nav-user-name {
+        text-transform: capitalize;
+        font-weight: 550;
+        background-color: inherit;
+        border: none;
+        color: rgb(0, 0, 0);
+        margin-left: 15px;
+    }
+
+    .nav-logout:hover {
+        color: rgb(0, 0, 0);
+
+    }
+
+    .nav-user-name:hover {
+        color: rgb(0, 0, 0);
+    }
+
+    .navbar-nav {
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    .nav-user-name img {
+        margin-bottom: 10px;
+        height: 40px;
+        border-radius: 50%;
+    }
+
+    .popup1 {
+        position: absolute;
+        top: 318px;
+        background-color: #ffffff;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .popup1 ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .popup1 a {
+        padding: 5px;
+        cursor: pointer;
+    }
+
+    .popup1 a:hover {
+        background-color: #f2f2f2;
+    }
+}
+
+@media (max-width:464px) {
+    .navbar-collapse {
+        background-color: #e8e8e8;
+        height: fit-content;
+    }
+
+    .navbar-logo {
+        margin-right: 0;
+    }
+
+    .navbar-toggler {
+        margin-right: 20px;
+        padding: 4px;
+        font-size: 15px;
+    }
+
+    .nav-logout {
+        font-weight: 400;
+        background-color: inherit;
+        border: none;
+        cursor: pointer;
+        color: rgb(0, 0, 0);
+        margin-left: 5px;
+    }
+
+    .networth {
+        display: none !important;
+    }
+
+    .networth1 {
+        font-weight: 400;
+        background-color: inherit;
+        border: none;
+        cursor: pointer;
+        color: rgb(0, 133, 40);
+        margin-right: 5px;
+    }
+
+    .nav-user-name {
+        text-transform: capitalize;
+        font-weight: 550;
+        background-color: inherit;
+        border: none;
+        color: rgb(0, 0, 0);
+        margin-left: 15px;
+    }
+
+    .nav-logout:hover {
+        color: rgb(0, 0, 0);
+
+    }
+
+    .nav-user-name:hover {
+        color: rgb(0, 0, 0);
+    }
+
+    .nav-user-name img {
+        margin-bottom: 10px;
+        height: 40px;
+        border-radius: 50%;
+    }
+
+    .popup1 {
+        position: absolute;
+        top: 318px;
+        background-color: #ffffff;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .popup1 ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .popup1 a {
+        padding: 5px;
+        cursor: pointer;
+    }
+
+    .popup1 a:hover {
+        background-color: #f2f2f2;
+    }
+
+
+}
+
+@media (min-width:992px) {
+    .navbar-nav {
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    .networth1 {
+        display: none !important;
+    }
+
+    .nav-user-name img {
+        margin-right: 10px;
+        height: 40px;
+        border-radius: 50%;
+    }
+
+    .popup1 {
+        position: absolute;
+        top: 62px;
+        right: 10px;
+        background-color: #ffffff;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .popup1 ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .popup1 a {
+        padding: 5px;
+        cursor: pointer;
+    }
+
+    .popup1 a:hover {
+        background-color: #f2f2f2;
+    }
+
+    .navbar_dropdown {
+        height: 20px;
+        width: 20px;
+        font-size: 20px;
+        background-color: yellow;
+    }
+
+}
+
+@media (max-width:1100px) {
+    .navbar_username {
+        display: none;
+    }
+}
+
+
+.net-worth {
+	padding: 0px 30px 0px 0px;
+	color: #fff;
+	background: linear-gradient(to right, #0062ff 0, #fff 20%, #15ff00 30%);
+	background-position: 0;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	animation: worth 6s infinite linear;
+	animation-fill-mode: forwards;
+	-webkit-text-size-adjust: none;
+	font-weight: 600;
+	font-size: 14px;
+	text-decoration: none;
+	border-radius: 10px;
+	white-space: nowrap;
+	font-family: "Poppins", sans-serif;
+  }
+  @-moz-keyframes worth {
+	0% {
+	  background-position: 0;
+	}
+	60% {
+	  background-position: 180px;
+	}
+	100% {
+	  background-position: 180px;
+	}
+  }
+  @-webkit-keyframes worth {
+	0% {
+	  background-position: 0;
+	}
+	60% {
+	  background-position: 180px;
+	}
+	100% {
+	  background-position: 180px;
+	}
+  }
+  @-o-keyframes worth {
+	0% {
+	  background-position: 0;
+	}
+	60% {
+	  background-position: 180px;
+	}
+	100% {
+	  background-position: 180px;
+	}
+  }
+  @keyframes worth {
+	0% {
+	  background-position: 0;
+	}
+	60% {
+	  background-position: 180px;
+	}
+	100% {
+	  background-position: 180px;
+	}
+  }
+@media (max-width:991px){
+    .net-worth {
+        padding: 0px 30px 0px 0px;
+        color: #fff;
+        background: linear-gradient(to right, #0062ff 0, #fff 20%, #15ff00 30%);
+        background-position: 0;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: worth 6s infinite linear;
+        animation-fill-mode: forwards;
+        -webkit-text-size-adjust: none;
+        font-weight: 600;
+        font-size: 14px;
+        border-radius: 10px;
+        display: flex !important;
+        white-space: nowrap;
+        height: 33px;
+        text-decoration: none;
+        font-family: "Poppins", sans-serif;
+        justify-content: space-between;
+        flex-direction: column !important;
+    }
+    .net-worth:hover{
+        text-decoration: none !important;
+    }
+}
